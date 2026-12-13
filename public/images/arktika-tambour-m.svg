@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" fill="none">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="640" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F2E9"/>
+      <stop offset="100%" stop-color="#E3D2B6"/>
+    </linearGradient>
+    <linearGradient id="wood5" x1="0" y1="150" x2="0" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DDA05E"/>
+      <stop offset="100%" stop-color="#AD6E30"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="460" fill="url(#bg5)"/>
+  <ellipse cx="325" cy="386" rx="260" ry="25" fill="#C2AC8E" opacity="0.55"/>
+  <!-- Wide Insulated Cabin with Tambour (Arctic M+) -->
+  <polygon points="430,170 548,150 548,354 430,380" fill="#965D26"/>
+  <rect x="108" y="170" width="322" height="210" fill="url(#wood5)"/>
+  <line x1="108" y1="208" x2="430" y2="208" stroke="#86511F" stroke-width="2" opacity="0.45"/>
+  <line x1="108" y1="246" x2="430" y2="246" stroke="#86511F" stroke-width="2" opacity="0.45"/>
+  <line x1="108" y1="284" x2="430" y2="284" stroke="#86511F" stroke-width="2" opacity="0.45"/>
+  <line x1="108" y1="322" x2="430" y2="322" stroke="#86511F" stroke-width="2" opacity="0.45"/>
+  <line x1="108" y1="356" x2="430" y2="356" stroke="#86511F" stroke-width="2" opacity="0.45"/>
+  <!-- Partition seam indicator (tambour + warm bedroom) -->
+  <rect x="246" y="170" width="8" height="210" fill="#7D4B1B" opacity="0.65"/>
+  <!-- Entrance into vestibule -->
+  <path d="M138,380 L138,258 A42,42 0 0,1 222,258 L222,380 Z" fill="#2A190B"/>
+  <rect x="142" y="268" width="24" height="108" rx="4" fill="#E3F2FD" opacity="0.55"/>
+  <rect x="168" y="260" width="24" height="116" rx="4" fill="#F0F8FF" opacity="0.62"/>
+  <rect x="194" y="268" width="24" height="108" rx="4" fill="#E3F2FD" opacity="0.55"/>
+  <path d="M135,380 L135,258 A45,45 0 0,1 225,258 L225,380" stroke="#F5D6A7" stroke-width="7" fill="none"/>
+  <!-- Warm sleeping chamber badge/window -->
+  <rect x="308" y="232" width="66" height="56" rx="10" fill="#E5F3FA" stroke="#F5D6A7" stroke-width="6"/>
+  <line x1="341" y1="232" x2="341" y2="288" stroke="#86511F" stroke-width="4"/>
+  <!-- Hinged Pitched/Sloped Roof -->
+  <polygon points="92,174 270,104 446,174 562,150 398,88 270,104" fill="#1F4C36"/>
+  <polygon points="90,176 270,102 448,176 438,188 270,118 100,188" fill="#153525"/>
+  <rect x="24" y="406" width="268" height="32" rx="16" fill="#FFFFFF" opacity="0.88"/>
+  <text x="158" y="427" text-anchor="middle" fill="#5C3D1B" font-family="sans-serif" font-size="13" font-weight="700">Арктика M+ тамбур • 110×75×80 см</text>
+</svg>

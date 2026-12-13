@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="640" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF3E6"/>
+      <stop offset="100%" stop-color="#EFE0C6"/>
+    </linearGradient>
+    <linearGradient id="wood1" x1="0" y1="120" x2="0" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DFA566"/>
+      <stop offset="100%" stop-color="#B97B3B"/>
+    </linearGradient>
+    <linearGradient id="woodSide1" x1="0" y1="150" x2="0" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C38646"/>
+      <stop offset="100%" stop-color="#9E652B"/>
+    </linearGradient>
+    <linearGradient id="roof1" x1="0" y1="70" x2="0" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2D5E45"/>
+      <stop offset="100%" stop-color="#1D402E"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="460" fill="url(#bg1)"/>
+  <circle cx="530" cy="95" r="48" fill="#FBE6B7" opacity="0.8"/>
+  <ellipse cx="325" cy="382" rx="220" ry="26" fill="#C9B293" opacity="0.55"/>
+  <!-- Side Wall -->
+  <polygon points="375,180 500,158 500,352 375,376" fill="url(#woodSide1)"/>
+  <line x1="375" y1="215" x2="500" y2="193" stroke="#8C5622" stroke-width="2" opacity="0.5"/>
+  <line x1="375" y1="250" x2="500" y2="228" stroke="#8C5622" stroke-width="2" opacity="0.5"/>
+  <line x1="375" y1="285" x2="500" y2="263" stroke="#8C5622" stroke-width="2" opacity="0.5"/>
+  <line x1="375" y1="320" x2="500" y2="298" stroke="#8C5622" stroke-width="2" opacity="0.5"/>
+  <!-- Front Wall -->
+  <polygon points="155,180 265,105 375,180 375,376 155,376" fill="url(#wood1)"/>
+  <line x1="155" y1="215" x2="375" y2="215" stroke="#9D642B" stroke-width="2" opacity="0.45"/>
+  <line x1="155" y1="250" x2="375" y2="250" stroke="#9D642B" stroke-width="2" opacity="0.45"/>
+  <line x1="155" y1="285" x2="375" y2="285" stroke="#9D642B" stroke-width="2" opacity="0.45"/>
+  <line x1="155" y1="320" x2="375" y2="320" stroke="#9D642B" stroke-width="2" opacity="0.45"/>
+  <line x1="155" y1="352" x2="375" y2="352" stroke="#9D642B" stroke-width="2" opacity="0.45"/>
+  <!-- Entrance Arch -->
+  <path d="M225,376 L225,275 A40,40 0 0,1 305,275 L305,376 Z" fill="#3B2410"/>
+  <path d="M221,376 L221,275 A44,44 0 0,1 309,275 L309,376" stroke="#F4D3A1" stroke-width="7" fill="none"/>
+  <!-- Nameplate -->
+  <rect x="230" y="182" width="70" height="24" rx="5" fill="#F6DEC0" stroke="#9A642C" stroke-width="2"/>
+  <line x1="244" y1="194" x2="286" y2="194" stroke="#7B4E20" stroke-width="3" stroke-linecap="round"/>
+  <!-- Base Legs -->
+  <rect x="162" y="374" width="26" height="12" rx="3" fill="#6E441B"/>
+  <rect x="342" y="374" width="26" height="12" rx="3" fill="#6E441B"/>
+  <rect x="468" y="350" width="24" height="12" rx="3" fill="#5A3715"/>
+  <!-- Roof Side -->
+  <polygon points="265,92 395,74 522,155 392,188" fill="url(#roof1)"/>
+  <!-- Roof Front Trim -->
+  <polygon points="135,192 265,92 395,192 380,204 265,115 150,204" fill="#183627"/>
+  <polygon points="142,195 265,100 388,195 381,202 265,112 149,202" fill="#F2CFA0"/>
+  <!-- Placeholder label -->
+  <rect x="24" y="406" width="212" height="32" rx="16" fill="#FFFFFF" opacity="0.88"/>
+  <text x="130" y="427" text-anchor="middle" fill="#5C3D1B" font-family="sans-serif" font-size="13" font-weight="700">Комфорт S • 65×50×55 см</text>
+</svg>

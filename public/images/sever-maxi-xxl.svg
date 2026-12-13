@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" fill="none">
+  <defs>
+    <linearGradient id="bg8" x1="0" y1="0" x2="640" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8F1E4"/>
+      <stop offset="100%" stop-color="#E2CAA8"/>
+    </linearGradient>
+    <linearGradient id="wood8" x1="0" y1="130" x2="0" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CE8B47"/>
+      <stop offset="100%" stop-color="#9B5D22"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="460" fill="url(#bg8)"/>
+  <ellipse cx="325" cy="388" rx="270" ry="25" fill="#BBA282" opacity="0.6"/>
+  <!-- XXL Heavy-Duty Insulated Cabin -->
+  <polygon points="444,154 560,136 560,356 444,382" fill="#7E4A1A"/>
+  <rect x="92" y="154" width="352" height="228" fill="url(#wood8)"/>
+  <line x1="92" y1="192" x2="444" y2="192" stroke="#6E3F15" stroke-width="2.5" opacity="0.5"/>
+  <line x1="92" y1="230" x2="444" y2="230" stroke="#6E3F15" stroke-width="2.5" opacity="0.5"/>
+  <line x1="92" y1="268" x2="444" y2="268" stroke="#6E3F15" stroke-width="2.5" opacity="0.5"/>
+  <line x1="92" y1="306" x2="444" y2="306" stroke="#6E3F15" stroke-width="2.5" opacity="0.5"/>
+  <line x1="92" y1="344" x2="444" y2="344" stroke="#6E3F15" stroke-width="2.5" opacity="0.5"/>
+  <!-- Heavy Corner Timber Framing -->
+  <rect x="92" y="154" width="18" height="228" fill="#4E2D0F"/>
+  <rect x="256" y="154" width="12" height="228" fill="#4E2D0F"/>
+  <rect x="426" y="154" width="18" height="228" fill="#4E2D0F"/>
+  <!-- Giant Entrance with Thermal Curtain -->
+  <path d="M126,382 L126,232 A52,52 0 0,1 230,232 L230,382 Z" fill="#231408"/>
+  <rect x="132" y="244" width="28" height="134" rx="4" fill="#DCEEF8" opacity="0.52"/>
+  <rect x="164" y="234" width="28" height="144" rx="4" fill="#EBF6FC" opacity="0.6"/>
+  <rect x="196" y="244" width="28" height="134" rx="4" fill="#DCEEF8" opacity="0.52"/>
+  <path d="M122,382 L122,232 A56,56 0 0,1 234,232 L234,382" stroke="#F3D19E" stroke-width="8" fill="none"/>
+  <!-- Double-glazed style inspection window -->
+  <rect x="312" y="218" width="76" height="66" rx="10" fill="#E1F0F7" stroke="#4E2D0F" stroke-width="8"/>
+  <line x1="350" y1="218" x2="350" y2="284" stroke="#4E2D0F" stroke-width="5"/>
+  <line x1="312" y1="251" x2="388" y2="251" stroke="#4E2D0F" stroke-width="5"/>
+  <!-- Reinforced Hinged Roof -->
+  <polygon points="74,146 462,146 576,130 212,118" fill="#3B2412"/>
+  <polygon points="72,134 464,134 576,120 462,154 72,154" fill="#593318"/>
+  <rect x="72" y="148" width="392" height="10" fill="#F3D19E"/>
+  <rect x="24" y="406" width="276" height="32" rx="16" fill="#FFFFFF" opacity="0.9"/>
+  <text x="162" y="427" text-anchor="middle" fill="#5C3D1B" font-family="sans-serif" font-size="13" font-weight="700">Север Макси XXL • 150×105×105 см</text>
+</svg>

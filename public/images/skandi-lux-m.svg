@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" fill="none">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="640" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF5EC"/>
+      <stop offset="100%" stop-color="#E5D5BC"/>
+    </linearGradient>
+    <linearGradient id="wood4" x1="0" y1="150" x2="0" y2="375" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E6B67E"/>
+      <stop offset="100%" stop-color="#C28749"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="460" fill="url(#bg4)"/>
+  <ellipse cx="320" cy="385" rx="250" ry="24" fill="#C4AF92" opacity="0.55"/>
+  <!-- Modern Flat-Sloped Roof (Scandi style, opening roof) -->
+  <!-- Side Wall -->
+  <polygon points="392,162 522,182 522,356 392,378" fill="#A66E36"/>
+  <line x1="392" y1="202" x2="522" y2="218" stroke="#7D4F21" stroke-width="2" opacity="0.5"/>
+  <line x1="392" y1="242" x2="522" y2="256" stroke="#7D4F21" stroke-width="2" opacity="0.5"/>
+  <line x1="392" y1="282" x2="522" y2="294" stroke="#7D4F21" stroke-width="2" opacity="0.5"/>
+  <line x1="392" y1="322" x2="522" y2="332" stroke="#7D4F21" stroke-width="2" opacity="0.5"/>
+  <!-- Front Wall -->
+  <rect x="132" y="162" width="260" height="216" fill="url(#wood4)"/>
+  <line x1="132" y1="202" x2="392" y2="202" stroke="#96612B" stroke-width="2" opacity="0.45"/>
+  <line x1="132" y1="242" x2="392" y2="242" stroke="#96612B" stroke-width="2" opacity="0.45"/>
+  <line x1="132" y1="282" x2="392" y2="282" stroke="#96612B" stroke-width="2" opacity="0.45"/>
+  <line x1="132" y1="322" x2="392" y2="322" stroke="#96612B" stroke-width="2" opacity="0.45"/>
+  <!-- Dark Graphite Corner Trim -->
+  <rect x="132" y="162" width="12" height="216" fill="#2B2D2F"/>
+  <rect x="380" y="162" width="12" height="216" fill="#2B2D2F"/>
+  <!-- Modern Rectangular Framed Entrance -->
+  <rect x="172" y="232" width="96" height="146" rx="10" fill="#2A1A0D"/>
+  <rect x="172" y="232" width="96" height="146" rx="10" stroke="#2B2D2F" stroke-width="8" fill="none"/>
+  <!-- Decorative Slats -->
+  <rect x="300" y="206" width="10" height="136" rx="3" fill="#6D441B"/>
+  <rect x="322" y="206" width="10" height="136" rx="3" fill="#6D441B"/>
+  <rect x="344" y="206" width="10" height="136" rx="3" fill="#6D441B"/>
+  <!-- Flat Sloped Roof Overhang -->
+  <polygon points="112,146 414,146 544,170 408,170 112,168" fill="#2B2D2F"/>
+  <polygon points="112,136 414,136 544,162 414,156 112,154" fill="#3D4145"/>
+  <rect x="24" y="406" width="244" height="32" rx="16" fill="#FFFFFF" opacity="0.88"/>
+  <text x="146" y="427" text-anchor="middle" fill="#5C3D1B" font-family="sans-serif" font-size="13" font-weight="700">Сканди Люкс M • 95×75×75 см</text>
+</svg>

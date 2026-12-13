@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="640" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F9F4EB"/>
+      <stop offset="100%" stop-color="#E7D8BE"/>
+    </linearGradient>
+    <linearGradient id="wood3" x1="0" y1="130" x2="0" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E3AC6F"/>
+      <stop offset="100%" stop-color="#BA7C3E"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="460" fill="url(#bg3)"/>
+  <ellipse cx="325" cy="385" rx="245" ry="26" fill="#C4B093" opacity="0.55"/>
+  <!-- Side Wall -->
+  <polygon points="395,165 530,145 530,355 395,380" fill="#A56930"/>
+  <line x1="395" y1="205" x2="530" y2="185" stroke="#7A4B1E" stroke-width="2" opacity="0.5"/>
+  <line x1="395" y1="245" x2="530" y2="225" stroke="#7A4B1E" stroke-width="2" opacity="0.5"/>
+  <line x1="395" y1="285" x2="530" y2="265" stroke="#7A4B1E" stroke-width="2" opacity="0.5"/>
+  <line x1="395" y1="325" x2="530" y2="305" stroke="#7A4B1E" stroke-width="2" opacity="0.5"/>
+  <!-- Front Wall -->
+  <polygon points="130,165 262,88 395,165 395,380 130,380" fill="url(#wood3)"/>
+  <line x1="130" y1="205" x2="395" y2="205" stroke="#8E5824" stroke-width="2" opacity="0.45"/>
+  <line x1="130" y1="245" x2="395" y2="245" stroke="#8E5824" stroke-width="2" opacity="0.45"/>
+  <line x1="130" y1="285" x2="395" y2="285" stroke="#8E5824" stroke-width="2" opacity="0.45"/>
+  <line x1="130" y1="325" x2="395" y2="325" stroke="#8E5824" stroke-width="2" opacity="0.45"/>
+  <line x1="130" y1="360" x2="395" y2="360" stroke="#8E5824" stroke-width="2" opacity="0.45"/>
+  <!-- Offset Entrance (warmer interior!) -->
+  <path d="M170,380 L170,262 A46,46 0 0,1 262,262 L262,380 Z" fill="#321E0E"/>
+  <path d="M166,380 L166,262 A50,50 0 0,1 266,262 L266,380" stroke="#5A391B" stroke-width="8" fill="none"/>
+  <!-- Small cozy window on warm sleeping side -->
+  <rect x="304" y="232" width="52" height="52" rx="8" fill="#DFEFF7" stroke="#5A391B" stroke-width="6"/>
+  <line x1="330" y1="232" x2="330" y2="284" stroke="#5A391B" stroke-width="4"/>
+  <line x1="304" y1="258" x2="356" y2="258" stroke="#5A391B" stroke-width="4"/>
+  <!-- Roof -->
+  <polygon points="262,74 415,56 548,140 410,176" fill="#214E37"/>
+  <polygon points="112,176 262,74 414,176 401,189 262,96 125,189" fill="#173827"/>
+  <rect x="24" y="406" width="256" height="32" rx="16" fill="#FFFFFF" opacity="0.88"/>
+  <text x="152" y="427" text-anchor="middle" fill="#5C3D1B" font-family="sans-serif" font-size="13" font-weight="700">Стандарт Термо M • 90×70×75 см</text>
+</svg>

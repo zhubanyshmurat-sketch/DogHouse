@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" fill="none">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="640" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF2E4"/>
+      <stop offset="100%" stop-color="#E6CFAF"/>
+    </linearGradient>
+    <linearGradient id="wood6" x1="0" y1="110" x2="0" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D99550"/>
+      <stop offset="100%" stop-color="#A66527"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="460" fill="url(#bg6)"/>
+  <ellipse cx="325" cy="386" rx="260" ry="26" fill="#BFA686" opacity="0.58"/>
+  <!-- Large Winter Luxe L House -->
+  <polygon points="405,158 545,136 545,356 405,382" fill="#8C531E"/>
+  <line x1="405" y1="196" x2="545" y2="174" stroke="#683D15" stroke-width="2.5" opacity="0.55"/>
+  <line x1="405" y1="234" x2="545" y2="212" stroke="#683D15" stroke-width="2.5" opacity="0.55"/>
+  <line x1="405" y1="272" x2="545" y2="250" stroke="#683D15" stroke-width="2.5" opacity="0.55"/>
+  <line x1="405" y1="310" x2="545" y2="288" stroke="#683D15" stroke-width="2.5" opacity="0.55"/>
+  <!-- Front Gable Wall -->
+  <polygon points="118,158 261,76 405,158 405,382 118,382" fill="url(#wood6)"/>
+  <line x1="118" y1="198" x2="405" y2="198" stroke="#7E4B1C" stroke-width="2" opacity="0.45"/>
+  <line x1="118" y1="238" x2="405" y2="238" stroke="#7E4B1C" stroke-width="2" opacity="0.45"/>
+  <line x1="118" y1="278" x2="405" y2="278" stroke="#7E4B1C" stroke-width="2" opacity="0.45"/>
+  <line x1="118" y1="318" x2="405" y2="318" stroke="#7E4B1C" stroke-width="2" opacity="0.45"/>
+  <line x1="118" y1="356" x2="405" y2="356" stroke="#7E4B1C" stroke-width="2" opacity="0.45"/>
+  <!-- Thick Corner Wooden Beams -->
+  <rect x="118" y="158" width="16" height="224" fill="#5D3714"/>
+  <rect x="389" y="158" width="16" height="224" fill="#5D3714"/>
+  <!-- Tall Large-Breed Entrance -->
+  <path d="M196,382 L196,246 A54,54 0 0,1 304,246 L304,382 Z" fill="#28170A"/>
+  <rect x="202" y="256" width="30" height="122" rx="4" fill="#DCEEF8" opacity="0.5"/>
+  <rect x="235" y="246" width="30" height="132" rx="4" fill="#EBF6FC" opacity="0.58"/>
+  <rect x="268" y="256" width="30" height="122" rx="4" fill="#DCEEF8" opacity="0.5"/>
+  <path d="M192,382 L192,246 A58,58 0 0,1 308,246 L308,382" stroke="#F4D3A2" stroke-width="8" fill="none"/>
+  <!-- Shingle Roof -->
+  <polygon points="261,62 422,44 564,132 418,170" fill="#1F4D36"/>
+  <polygon points="98,170 261,62 424,170 410,184 261,86 112,184" fill="#143323"/>
+  <polygon points="105,173 261,70 417,173 410,181 261,83 112,181" fill="#F4D3A2"/>
+  <rect x="24" y="406" width="240" height="32" rx="16" fill="#FFFFFF" opacity="0.88"/>
+  <text x="144" y="427" text-anchor="middle" fill="#5C3D1B" font-family="sans-serif" font-size="13" font-weight="700">Зима Люкс L • 115×85×90 см</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="640" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBF2E4"/>
+      <stop offset="100%" stop-color="#EAD6B8"/>
+    </linearGradient>
+    <linearGradient id="wood2" x1="0" y1="120" x2="0" y2="375" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D79452"/>
+      <stop offset="100%" stop-color="#AE6D2E"/>
+    </linearGradient>
+    <linearGradient id="roof2" x1="0" y1="90" x2="0" y2="205" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7B3F20"/>
+      <stop offset="100%" stop-color="#562A13"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="460" fill="url(#bg2)"/>
+  <ellipse cx="325" cy="384" rx="230" ry="26" fill="#C5AC8C" opacity="0.55"/>
+  <!-- Side Wall -->
+  <polygon points="382,174 510,152 510,354 382,378" fill="#9A5E26"/>
+  <line x1="382" y1="210" x2="510" y2="188" stroke="#744519" stroke-width="2" opacity="0.55"/>
+  <line x1="382" y1="246" x2="510" y2="224" stroke="#744519" stroke-width="2" opacity="0.55"/>
+  <line x1="382" y1="282" x2="510" y2="260" stroke="#744519" stroke-width="2" opacity="0.55"/>
+  <line x1="382" y1="318" x2="510" y2="296" stroke="#744519" stroke-width="2" opacity="0.55"/>
+  <!-- Front Wall -->
+  <polygon points="148,174 265,102 382,174 382,378 148,378" fill="url(#wood2)"/>
+  <line x1="148" y1="212" x2="382" y2="212" stroke="#8C5320" stroke-width="2" opacity="0.45"/>
+  <line x1="148" y1="250" x2="382" y2="250" stroke="#8C5320" stroke-width="2" opacity="0.45"/>
+  <line x1="148" y1="288" x2="382" y2="288" stroke="#8C5320" stroke-width="2" opacity="0.45"/>
+  <line x1="148" y1="326" x2="382" y2="326" stroke="#8C5320" stroke-width="2" opacity="0.45"/>
+  <!-- Corner trims -->
+  <rect x="148" y="174" width="12" height="204" fill="#F4D5A6"/>
+  <rect x="370" y="174" width="12" height="204" fill="#F4D5A6"/>
+  <!-- Entrance with Silicone Curtain -->
+  <rect x="218" y="248" width="90" height="130" rx="45" fill="#2E1B0C"/>
+  <!-- Silicone strips -->
+  <rect x="224" y="264" width="24" height="110" rx="4" fill="#DCEEF8" opacity="0.58"/>
+  <rect x="251" y="256" width="24" height="118" rx="4" fill="#EAF5FC" opacity="0.64"/>
+  <rect x="278" y="264" width="24" height="110" rx="4" fill="#DCEEF8" opacity="0.58"/>
+  <path d="M218,378 L218,290 A45,45 0 0,1 308,290 L308,378" stroke="#F4D5A6" stroke-width="7" fill="none"/>
+  <!-- Roof -->
+  <polygon points="265,88 405,68 532,148 398,184" fill="url(#roof2)"/>
+  <polygon points="130,186 265,88 400,186 387,198 265,109 143,198" fill="#4A230F"/>
+  <polygon points="136,189 265,95 394,189 387,196 265,106 143,196" fill="#F4D5A6"/>
+  <rect x="24" y="406" width="224" height="32" rx="16" fill="#FFFFFF" opacity="0.88"/>
+  <text x="136" y="427" text-anchor="middle" fill="#5C3D1B" font-family="sans-serif" font-size="13" font-weight="700">Зима Мини S+ • 75×55×60 см</text>
+</svg>
